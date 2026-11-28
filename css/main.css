@@ -10,3 +10,4 @@
 @import url("components/footer.css") layer(components);
 @import url("layout.css") layer(layout);
 @import url("components/field.css") layer(components);
+@import url("components/hero.css") layer(components);
