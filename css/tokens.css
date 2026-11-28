@@ -29,14 +29,19 @@
   --color-border: var(--sand-300);
   --color-badge-bg: var(--sage-300);
   --color-badge-text: var(--olive-900);
+  --color-footer-bg: var(--olive-900);
+  --color-footer-text: var(--cream-100);
+    
 }
 
 /* Mode sombre */
-[data-theme="dark"] {
+[data-theme="dark" ] { 
+  --color-footer-bg: #1f2710;
   --color-bg: var(--olive-900);
   --color-surface: #3a4720;
   --color-text: var(--cream-100);
   --color-primary: var(--sage-300);
   --color-on-primary: var(--olive-900);
   --color-border: #56632f;
+    --color-footer-bg: #1f2710;
 }

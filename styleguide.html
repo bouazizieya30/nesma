@@ -15,6 +15,17 @@
   </style>
 </head>
 <body>
+      <nav class="navbar" aria-label="Navigation principale">
+    <div class="navbar__inner">
+      <a class="navbar__brand" href="#">NESMA</a>
+      <ul class="navbar__list">
+        <li><a class="navbar__link" href="#" aria-current="page">Accueil</a></li>
+        <li><a class="navbar__link" href="#">Destinations</a></li>
+        <li><a class="navbar__link" href="#">À propos</a></li>
+        <li><a class="navbar__link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
   <header>
     <h1>NESMA – Styleguide</h1>
     <button class="button button--secondary" id="theme-toggle" type="button">Mode sombre</button>
@@ -66,7 +77,27 @@
       </div>
     </section>
   </main>
-
+    <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <p class="footer__title">NESMA</p>
+        <p>Escapades en Tunisie</p>
+      </div>
+      <div>
+        <p class="footer__title">Liens utiles</p>
+        <ul class="footer__list">
+          <li><a class="footer__link" href="#">Destinations</a></li>
+          <li><a class="footer__link" href="#">À propos</a></li>
+          <li><a class="footer__link" href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__title">Contact</p>
+        <p>contact@nesma.tn</p>
+      </div>
+      <p class="footer__copy">© 2026 NESMA. Projet pédagogique.</p>
+    </div>
+  </footer>
   <script>
     const bouton = document.getElementById("theme-toggle");
     bouton.addEventListener("click", () => {
