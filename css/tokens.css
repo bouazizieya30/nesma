@@ -31,6 +31,7 @@
   --color-badge-text: var(--olive-900);
   --color-footer-bg: var(--olive-900);
   --color-footer-text: var(--cream-100);
+  --color-error: #b3261e;
     
 }
 
@@ -43,5 +44,6 @@
   --color-primary: var(--sage-300);
   --color-on-primary: var(--olive-900);
   --color-border: #56632f;
-    --color-footer-bg: #1f2710;
+  --color-footer-bg: #1f2710;
+ --color-error: #ff8a80;
 }

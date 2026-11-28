@@ -87,6 +87,33 @@
         <div class="destination"><article class="card"><div class="card__body"><span class="badge">Nature</span><h3 class="card__title">Tozeur</h3><p>Oasis et désert.</p></div></article></div>
       </div>
     </section>
+        <section class="container stack">
+      <h2 class="section-title">Formulaire</h2>
+
+      <div class="field">
+        <label class="field__label" for="nom">Nom</label>
+        <input class="field__input" id="nom" name="nom" type="text" autocomplete="name">
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="email">E-mail</label>
+        <input class="field__input" id="email" name="email" type="email" autocomplete="email" aria-describedby="email-hint">
+        <p class="field__hint" id="email-hint">Exemple : nom@exemple.com</p>
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="email-err">E-mail (avec erreur)</label>
+        <input class="field__input" id="email-err" name="email-err" type="email" aria-invalid="true" aria-describedby="email-err-msg">
+        <p class="field__error" id="email-err-msg">Veuillez saisir une adresse e-mail valide.</p>
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="message">Message</label>
+        <textarea class="field__input" id="message" name="message"></textarea>
+      </div>
+
+      <button class="button" type="button">Envoyer</button>
+    </section>
   </main>
     <footer class="footer">
     <div class="footer__inner">
