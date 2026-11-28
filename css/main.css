@@ -8,3 +8,4 @@
 @import url("components/card.css") layer(components);
 @import url("components/navbar.css") layer(components);
 @import url("components/footer.css") layer(components);
+@import url("layout.css") layer(layout);
