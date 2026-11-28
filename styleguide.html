@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NESMA – Styleguide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <style>
+    main { max-width: 60rem; margin: 0 auto; padding: var(--space-6); display: grid; gap: var(--space-6); }
+    header { display: flex; justify-content: space-between; align-items: center; padding: var(--space-4) var(--space-6); }
+    .row { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; }
+  </style>
+</head>
+<body>
+      <nav class="navbar" aria-label="Navigation principale">
+    <div class="navbar__inner">
+      <a class="navbar__brand" href="#">NESMA</a>
+      <ul class="navbar__list">
+        <li><a class="navbar__link" href="#" aria-current="page">Accueil</a></li>
+        <li><a class="navbar__link" href="#">Destinations</a></li>
+        <li><a class="navbar__link" href="#">À propos</a></li>
+        <li><a class="navbar__link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <header>
+    <h1>NESMA – Styleguide</h1>
+    <button class="button button--secondary" id="theme-toggle" type="button">Mode sombre</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>Boutons</h2>
+      <div class="row">
+        <a class="button" href="#">Explorer</a>
+        <a class="button button--secondary" href="#">En savoir plus</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Badges</h2>
+      <div class="row">
+        <span class="badge">Mer</span>
+        <span class="badge">Nature</span>
+        <span class="badge">Culture</span>
+        <span class="badge">Détente</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Cartes (container query)</h2>
+      <p>Même carte dans deux conteneurs : étroit puis large.</p>
+
+      <div class="destination" style="max-width: 20rem;">
+        <article class="card">
+          <div class="card__body">
+            <span class="badge">Culture</span>
+            <h3 class="card__title">Sidi Bou Saïd</h3>
+            <p>Village blanc et bleu au bord de la mer.</p>
+            <a class="button" href="#">Découvrir</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="destination" style="max-width: 40rem; margin-top: 1.5rem;">
+        <article class="card">
+          <div class="card__body">
+            <span class="badge">Mer</span>
+            <h3 class="card__title">Djerba</h3>
+            <p>Île aux plages de sable fin et aux villages traditionnels.</p>
+            <a class="button" href="#">Découvrir</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+    <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <p class="footer__title">NESMA</p>
+        <p>Escapades en Tunisie</p>
+      </div>
+      <div>
+        <p class="footer__title">Liens utiles</p>
+        <ul class="footer__list">
+          <li><a class="footer__link" href="#">Destinations</a></li>
+          <li><a class="footer__link" href="#">À propos</a></li>
+          <li><a class="footer__link" href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__title">Contact</p>
+        <p>contact@nesma.tn</p>
+      </div>
+      <p class="footer__copy">© 2026 NESMA. Projet pédagogique.</p>
+    </div>
+  </footer>
+  <script>
+    const bouton = document.getElementById("theme-toggle");
+    bouton.addEventListener("click", () => {
+      const html = document.documentElement;
+      const sombre = html.dataset.theme === "dark";
+      html.dataset.theme = sombre ? "light" : "dark";
+      bouton.textContent = sombre ? "Mode sombre" : "Mode clair";
+    });
+  </script>
+</body>
+</html>
