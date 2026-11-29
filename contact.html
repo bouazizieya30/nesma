@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – NESMA</title>
+  <meta name="description" content="Contactez l'équipe NESMA pour une question ou une suggestion de destination.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header>
+    <nav class="navbar" aria-label="Navigation principale">
+      <div class="navbar__inner">
+        <a class="navbar__brand" href="index.html">NESMA</a>
+        <ul class="navbar__list">
+          <li><a class="navbar__link" href="index.html">Accueil</a></li>
+          <li><a class="navbar__link" href="destinations.html">Destinations</a></li>
+          <li><a class="navbar__link" href="about.html">À propos</a></li>
+          <li><a class="navbar__link" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu" class="container stack">
+    <h1 class="section-title">Contact</h1>
+    <p>Une question ou une idée de destination à nous proposer ? Écrivez-nous. Les champs marqués d’un astérisque (*) sont obligatoires.</p>
+
+    <form class="form" id="form-contact" action="#" method="post">
+      <div class="field">
+        <label class="field__label" for="nom">Nom *</label>
+        <input class="field__input" id="nom" name="nom" type="text" autocomplete="name" required>
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="email">E-mail *</label>
+        <input class="field__input" id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-aide">
+        <p class="field__hint" id="email-aide">Exemple : nom@exemple.com</p>
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="sujet">Sujet *</label>
+        <select class="field__input" id="sujet" name="sujet" required>
+          <option value="">Choisir un sujet</option>
+          <option value="question">Question</option>
+          <option value="suggestion">Suggestion de destination</option>
+          <option value="autre">Autre</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label class="field__label" for="message">Message *</label>
+        <textarea class="field__input" id="message" name="message" required></textarea>
+      </div>
+
+      <button class="button" type="submit">Envoyer</button>
+      <p id="form-statut" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <p class="footer__title">NESMA</p>
+        <p>Escapades en Tunisie</p>
+      </div>
+      <div>
+        <p class="footer__title">Liens utiles</p>
+        <ul class="footer__list">
+          <li><a class="footer__link" href="destinations.html">Destinations</a></li>
+          <li><a class="footer__link" href="about.html">À propos</a></li>
+          <li><a class="footer__link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__title">Contact</p>
+        <p>contact@nesma.tn</p>
+      </div>
+      <p class="footer__copy">© 2026 NESMA. Projet pédagogique.</p>
+    </div>
+  </footer>
+</body>
+</html>

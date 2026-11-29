@@ -47,4 +47,9 @@
 .fiche dd {
   margin: 0;
 }
+.form {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 36rem;
+}
 }
