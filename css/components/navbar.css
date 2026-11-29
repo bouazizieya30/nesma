@@ -48,7 +48,9 @@
     background: var(--color-primary);
     color: var(--color-on-primary);
   }
-  .navbar--js .navbar__toggle {
+}
+
+.navbar--js .navbar__toggle {
   display: inline-flex;
 }
 
@@ -74,5 +76,4 @@
     width: auto;
     order: 0;
   }
-}
 }
