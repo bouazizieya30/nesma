@@ -17,6 +17,10 @@
   &:hover {
     transform: translateY(-2px);
   }
+  &[aria-pressed="true"] {
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+  }
 }
 
 .button--secondary {
