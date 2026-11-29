@@ -29,4 +29,22 @@
 
 .section-title {
   font-size: clamp(1.5rem, 1.2rem + 1.5vw, 2.25rem);
+  .breadcrumb {
+  font-size: 0.875rem;
+}
+
+.fiche {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: var(--space-2) var(--space-4);
+  margin: 0;
+}
+
+.fiche dt {
+  font-weight: 600;
+}
+
+.fiche dd {
+  margin: 0;
+}
 }
