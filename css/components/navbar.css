@@ -48,4 +48,31 @@
     background: var(--color-primary);
     color: var(--color-on-primary);
   }
+  .navbar--js .navbar__toggle {
+  display: inline-flex;
+}
+
+.navbar--js .navbar__list {
+  display: none;
+  flex-direction: column;
+  width: 100%;
+  order: 3;
+}
+
+.navbar--js .navbar__list[data-open="true"] {
+  display: flex;
+}
+
+@media (min-width: 48rem) {
+  .navbar--js .navbar__toggle {
+    display: none;
+  }
+
+  .navbar--js .navbar__list {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    order: 0;
+  }
+}
 }
