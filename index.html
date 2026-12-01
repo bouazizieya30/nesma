@@ -39,7 +39,10 @@
             <a class="button button--secondary" href="about.html">En savoir plus</a>
           </div>
         </div>
-        <div class="hero__media" role="img" aria-label="Espace réservé pour une photo de destination"></div>
+        <picture>
+          <source type="image/webp" srcset="assets/images/hero-480.webp 480w, assets/images/hero-960.webp 960w, assets/images/hero-1440.webp 1440w" sizes="(min-width: 64rem) 36rem, 100vw">
+          <img class="hero__media" src="assets/images/hero-960.jpg" width="960" height="720" alt="Village blanc et bleu de Sidi Bou Saïd au bord de la mer, avec un palmier et un dôme bleu" fetchpriority="high">
+        </picture>
       </div>
     </section>
 
@@ -48,11 +51,15 @@
       <div class="card-grid">
         <div class="destination">
           <article class="card">
+            <picture>
+              <source type="image/webp" srcset="assets/images/sidi-bou-said-400.webp 400w, assets/images/sidi-bou-said-800.webp 800w" sizes="(min-width: 64rem) 22rem, (min-width: 40rem) 50vw, 100vw">
+              <img class="card__media" src="assets/images/sidi-bou-said-800.jpg" width="800" height="450" loading="lazy" alt="Dôme blanc et bougainvillées roses à Sidi Bou Saïd, face à la mer">
+            </picture>
             <div class="card__body">
               <span class="badge">Culture</span>
               <h3 class="card__title">Sidi Bou Saïd</h3>
               <p>Village blanc et bleu au bord de la mer.</p>
-              <a class="button" href="destinations.html">Découvrir</a>
+              <a class="button" href="detail.html?id=sidi-bou-said">Découvrir</a>
             </div>
           </article>
         </div>
@@ -62,7 +69,7 @@
               <span class="badge">Mer</span>
               <h3 class="card__title">Djerba</h3>
               <p>Île aux plages de sable fin.</p>
-              <a class="button" href="destinations.html">Découvrir</a>
+              <a class="button" href="detail.html?id=djerba">Découvrir</a>
             </div>
           </article>
         </div>
@@ -71,8 +78,8 @@
             <div class="card__body">
               <span class="badge">Nature</span>
               <h3 class="card__title">Tabarka</h3>
-              <p>Mer, forêts et corail.</p>
-              <a class="button" href="destinations.html">Découvrir</a>
+              <p>Mer, forêts et fonds marins.</p>
+              <a class="button" href="detail.html?id=tabarka">Découvrir</a>
             </div>
           </article>
         </div>
@@ -103,9 +110,10 @@
         <p class="footer__title">Contact</p>
         <p>contact@nesma.tn</p>
       </div>
-      <p class="footer__copy">© 2026 NESMA. Projet pédagogique.</p>
+      <p class="footer__copy">© 2026 NESMA. Projet pédagogique. Photos : Ayoub Chebbi et Ferdaous Fellah sur <a class="footer__link" href="https://unsplash.com">Unsplash</a>.</p>
     </div>
   </footer>
-    <script type="module" src="js/main.js"></script>
+
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>
