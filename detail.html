@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Détail – NESMA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header>
+    <nav class="navbar" aria-label="Navigation principale">
+      <div class="navbar__inner">
+        <a class="navbar__brand" href="index.html">NESMA</a>
+        <ul class="navbar__list">
+          <li><a class="navbar__link" href="index.html">Accueil</a></li>
+          <li><a class="navbar__link" href="destinations.html" aria-current="page">Destinations</a></li>
+          <li><a class="navbar__link" href="about.html">À propos</a></li>
+          <li><a class="navbar__link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu" class="container stack">
+    <nav class="breadcrumb" aria-label="Fil d’Ariane">
+      <a href="index.html">Accueil</a> › <a href="destinations.html">Destinations</a> › <span id="d-fil">Détail</span>
+    </nav>
+
+    <article class="stack">
+      <span class="badge" id="d-categorie">Catégorie</span>
+      <h1 class="section-title" id="d-nom">Chargement…</h1>
+      <p id="d-resume"></p>
+      <p id="d-description"></p>
+
+      <section aria-labelledby="fiche-titre">
+        <h2 id="fiche-titre">Fiche pratique</h2>
+        <dl class="fiche">
+          <dt>Région</dt><dd id="d-region">–</dd>
+          <dt>Période conseillée</dt><dd id="d-periode">–</dd>
+          <dt>Durée conseillée</dt><dd id="d-duree">–</dd>
+        </dl>
+      </section>
+
+      <noscript>
+        <p>Cette page a besoin de JavaScript pour afficher le détail d’une destination. Vous pouvez revenir à la <a href="destinations.html">liste des destinations</a>.</p>
+      </noscript>
+
+      <a class="button button--secondary" href="destinations.html">Retour aux destinations</a>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <p class="footer__title">NESMA</p>
+        <p>Escapades en Tunisie</p>
+      </div>
+      <div>
+        <p class="footer__title">Liens utiles</p>
+        <ul class="footer__list">
+          <li><a class="footer__link" href="destinations.html">Destinations</a></li>
+          <li><a class="footer__link" href="about.html">À propos</a></li>
+          <li><a class="footer__link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__title">Contact</p>
+        <p>contact@nesma.tn</p>
+      </div>
+      <p class="footer__copy">© 2026 NESMA. Projet pédagogique.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/detail.js"></script>
+</body>
+  <script type="module" src="js/main.js"></script>
+</html>
