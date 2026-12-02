@@ -1,0 +1,102 @@
+[
+  {
+    "id": "sidi-bou-said",
+    "nom": "Sidi Bou Saïd",
+    "region": "Tunis",
+    "categorie": "culture",
+    "resume": "Village blanc et bleu au bord de la mer.",
+    "description": "Perché sur une colline face au golfe de Tunis, Sidi Bou Saïd séduit par ses ruelles pavées, ses portes bleues et ses terrasses de café avec vue sur la mer.",
+    "periode": "Printemps et automne",
+    "duree": "Une demi-journée"
+  },
+  {
+    "id": "djerba",
+    "nom": "Djerba",
+    "region": "Médenine",
+    "categorie": "mer",
+    "resume": "Île aux plages de sable fin.",
+    "description": "Djerba allie plages tranquilles, villages traditionnels et marchés d'artisanat. C'est une destination idéale pour se reposer.",
+    "periode": "De mai à septembre",
+    "duree": "3 à 5 jours"
+  },
+  {
+    "id": "tabarka",
+    "nom": "Tabarka",
+    "region": "Jendouba",
+    "categorie": "nature",
+    "resume": "Mer, forêts et fonds marins.",
+    "description": "Au nord-ouest du pays, Tabarka offre des criques, des forêts de chênes-lièges proches et de beaux fonds marins pour la plongée.",
+    "periode": "De mai à octobre",
+    "duree": "2 à 3 jours"
+  },
+  {
+    "id": "kairouan",
+    "nom": "Kairouan",
+    "region": "Kairouan",
+    "categorie": "culture",
+    "resume": "Ville sainte et patrimoine.",
+    "description": "Kairouan est connue pour sa Grande Mosquée, sa médina et son artisanat, notamment les tapis.",
+    "periode": "D'octobre à avril",
+    "duree": "1 journée"
+  },
+  {
+    "id": "hammamet",
+    "nom": "Hammamet",
+    "region": "Nabeul",
+    "categorie": "detente",
+    "resume": "Plages et médina.",
+    "description": "Hammamet propose de longues plages, une médina fortifiée et de nombreux lieux pour se détendre en bord de mer.",
+    "periode": "De mai à octobre",
+    "duree": "2 à 4 jours"
+  },
+  {
+    "id": "tozeur",
+    "nom": "Tozeur",
+    "region": "Tozeur",
+    "categorie": "nature",
+    "resume": "Oasis et désert.",
+    "description": "Porte du Sahara, Tozeur est entourée de palmeraies et de paysages désertiques à découvrir en excursion.",
+    "periode": "D'octobre à avril",
+    "duree": "2 à 3 jours"
+  },
+  {
+    "id": "carthage",
+    "nom": "Carthage",
+    "region": "Tunis",
+    "categorie": "culture",
+    "resume": "Site antique face à la mer.",
+    "description": "Les vestiges de Carthage racontent l'histoire de la cité punique puis romaine, au bord du golfe de Tunis.",
+    "periode": "Toute l'année",
+    "duree": "Une demi-journée"
+  },
+  {
+    "id": "el-jem",
+    "nom": "El Jem",
+    "region": "Mahdia",
+    "categorie": "culture",
+    "resume": "Amphithéâtre romain impressionnant.",
+    "description": "L'amphithéâtre d'El Jem est l'un des mieux conservés du monde romain et une visite incontournable.",
+    "periode": "D'octobre à avril",
+    "duree": "Une demi-journée"
+  },
+  {
+    "id": "ain-draham",
+    "nom": "Aïn Draham",
+    "region": "Jendouba",
+    "categorie": "nature",
+    "resume": "Forêts et fraîcheur de la montagne.",
+    "description": "Au cœur de forêts de chênes, Aïn Draham est un lieu de randonnée et de calme, loin de la chaleur de la côte.",
+    "periode": "Printemps et automne",
+    "duree": "1 à 2 jours"
+  },
+  {
+    "id": "monastir",
+    "nom": "Monastir",
+    "region": "Monastir",
+    "categorie": "mer",
+    "resume": "Plages, ribat et marina au bord de la Méditerranée.",
+    "description": "Monastir réunit de belles plages de sable, un ribat historique face à la mer et une marina animée. C'est une destination idéale pour allier baignade et patrimoine.",
+    "periode": "De mai à octobre",
+    "duree": "2 à 3 jours"
+  }
+]
