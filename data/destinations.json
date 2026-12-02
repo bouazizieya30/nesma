@@ -88,5 +88,15 @@
     "description": "Au cœur de forêts de chênes, Aïn Draham est un lieu de randonnée et de calme, loin de la chaleur de la côte.",
     "periode": "Printemps et automne",
     "duree": "1 à 2 jours"
+  },
+  {
+    "id": "monastir",
+    "nom": "Monastir",
+    "region": "Monastir",
+    "categorie": "mer",
+    "resume": "Plages, ribat et marina au bord de la Méditerranée.",
+    "description": "Monastir réunit de belles plages de sable, un ribat historique face à la mer et une marina animée. C'est une destination idéale pour allier baignade et patrimoine.",
+    "periode": "De mai à octobre",
+    "duree": "2 à 3 jours"
   }
 ]
