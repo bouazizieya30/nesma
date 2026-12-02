@@ -1,0 +1,2 @@
+hero-480.webp, hero-960.webp, hero-1440.webp, hero-960.jpg : Photo par Ayoub Chebbi sur Unsplash (Sidi Bou Said, Tunisie). Recadrage 4:3 et compression par NESMA.
+sidi-bou-said-400.webp, sidi-bou-said-800.webp, sidi-bou-said-800.jpg : Photo par Ferdaous Fellah sur Unsplash (Sidi Bou Said, Tunisie). Recadrage 16:9 et compression par NESMA.
