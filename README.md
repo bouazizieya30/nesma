@@ -74,3 +74,5 @@ Photos libres de droits issues d'Unsplash : Ayoub Chebbi, Ferdaous Fellah et Ama
 ## Usage de l'IA
 
 Documenté dans le rapport d'intégration de l'IA.
+
+**Site en ligne :** https://bouazizieya30.github.io/nesma/
